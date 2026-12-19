@@ -59,7 +59,7 @@ light on the surrounding wall.
 
 For the gallery's own DIY spotlights:
 
-- LED, warm white (2,700–3,000 K) to suit the oxblood walls and gilt frames.
+- LED, warm white (2,700–3,000 K).
 - Colour rendering index (CRI) of 90 or higher, so colours read accurately.
 - Dimmable, so each light can be set to its work's light class.
 - Narrow-beam spotlights for individual works; check the light on the work

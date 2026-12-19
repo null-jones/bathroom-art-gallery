@@ -68,25 +68,17 @@ const config = {
         respectPrefersColorScheme: false,
       },
       navbar: {
-        title: 'The Jones & Wilson Collection',
+        title: 'Jones & Wilson Collection',
         logo: {
-          alt: 'The J&W Collection',
-          src: 'img/jw-compact-paper.svg',
+          alt: '',
+          src: 'img/favicon.svg',
         },
         items: [
-          {to: '/#visit', label: 'Visit', position: 'right', activeBaseRegex: '^/#'},
+          {to: '/', label: 'Home', position: 'right', exact: true},
           {to: '/collection', label: 'Collection', position: 'right'},
-          {to: '/#map', label: 'Gallery map', position: 'right', activeBaseRegex: '^/#'},
-          {to: '/#exhibitions', label: 'Exhibitions', position: 'right', activeBaseRegex: '^/#'},
-          {to: '/standards', label: 'Standards', position: 'right'},
         ],
       },
       footer: {
-        logo: {
-          alt: 'The J&W Collection',
-          src: 'img/jw-lockup-wall.svg',
-          height: 140,
-        },
         links: [
           {
             title: 'The collection',

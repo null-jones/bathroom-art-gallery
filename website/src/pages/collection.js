@@ -1,37 +1,69 @@
 import React, {useState} from 'react';
 import Layout from '@theme/Layout';
-import ArtworkCard from '@site/src/components/ArtworkCard';
-import {useCollection} from '@site/src/lib/collection';
+import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import {categoryLabel, displayTitle, journalOrder, useCollection} from '@site/src/lib/collection';
+
+function Entry({work, number, categories}) {
+  const image = useBaseUrl(work.image ? `/img/collection/${work.image}` : '/');
+  const target = `/collection/${work.slug}`;
+  const title = displayTitle(work);
+  return (
+    <article className="jw-entry">
+      {work.image && (
+        <figure>
+          <Link className="jw-plate" to={target}>
+            <img src={image} alt={work.image_alt || title} loading="lazy" />
+          </Link>
+          <figcaption>
+            <i>{title}</i>　/　{work.artist?.name || 'Artist unknown'}
+          </figcaption>
+        </figure>
+      )}
+      <div>
+        <span className="jw-kicker jw-ticket">
+          {String(number).padStart(2, '0')}　/　{categoryLabel(categories, work.category)}
+          {work.status === 'draft' && ' · In cataloguing'}
+        </span>
+        <h2>{title}</h2>
+        <p>{work.label || [work.series, work.medium].filter(Boolean).join(' · ')}</p>
+        <Link className="jw-pill" to={target} aria-label={`View ${title}`}>
+          {work.image ? 'View work' : 'View record'} <span aria-hidden="true">↗</span>
+        </Link>
+      </div>
+    </article>
+  );
+}
 
 export default function Collection() {
-  const {objects, categories} = useCollection();
+  const {objects, categories, site} = useCollection();
   const [selected, setSelected] = useState('all');
-  const shown = objects.filter((o) => selected === 'all' || o.category === selected);
+  const works = journalOrder(objects, site.featured);
+  const filters = categories.filter((c) => works.some((o) => o.category === c.key));
+  const shown = works.filter((o) => selected === 'all' || o.category === selected);
   return (
     <Layout title="Collection" description="Every work in the Jones & Wilson Collection.">
-      <main className="jw-container jw-section">
-        <h1 className="jw-page-title">The collection</h1>
-        <div className="jw-chips" role="group" aria-label="Filter by category">
-          {[{key: 'all', label: 'All works'}, ...categories].map((c) => (
-            <button
-              key={c.key}
-              type="button"
-              className="jw-chip"
-              aria-pressed={selected === c.key}
-              onClick={() => setSelected(c.key)}>
-              {c.label}
-            </button>
-          ))}
-        </div>
-        {shown.length ? (
-          <div className="jw-grid">
-            {shown.map((o) => (
-              <ArtworkCard key={o.slug} object={o} categories={categories} />
+      <main className="jw-wide jw-journal">
+        <div className="jw-strip">
+          <h1>The collection</h1>
+          <div className="jw-chips" role="group" aria-label="Filter by category">
+            {[{key: 'all', label: 'All works'}, ...filters].map((c) => (
+              <button
+                key={c.key}
+                className="jw-chip"
+                aria-pressed={selected === c.key}
+                onClick={() => setSelected(c.key)}>
+                {c.label}
+              </button>
             ))}
           </div>
-        ) : (
-          <p className="jw-muted">No works in this category yet.</p>
-        )}
+        </div>
+        <div aria-live="polite">
+          {shown.length === 0 && <p>No works in this category yet.</p>}
+          {shown.map((work) => (
+            <Entry key={work.slug} work={work} number={works.indexOf(work) + 1} categories={categories} />
+          ))}
+        </div>
       </main>
     </Layout>
   );

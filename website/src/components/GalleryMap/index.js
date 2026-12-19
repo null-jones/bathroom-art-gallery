@@ -32,20 +32,51 @@ function Plan() {
       viewBox="0 0 600 420"
       role="img"
       aria-label="Plan of the gallery: toilet near the west corner and vanity with mirror beside it on the north wall, narrow windows at the north ends of the east and west walls, the entrance on the east wall, and a ceiling light and fan towards the west">
-      <rect x="90" y="64" width="100" height="40" rx="4" fill="none" stroke="#5E534B" strokeWidth="1.5" />
-      <ellipse cx="140" cy="148" rx="37" ry="44" fill="none" stroke="#5E534B" strokeWidth="1.5" />
-      <rect x="215" y="64" width="240" height="105" fill="#EAE0CF" stroke="#5E534B" strokeWidth="1.5" />
-      <ellipse cx="335" cy="114" rx="48" ry="28" fill="none" stroke="#5E534B" strokeWidth="1.5" />
-      <path d="M221 69 H449" stroke="#B8955A" strokeWidth="4" />
-      <circle cx="170" cy="262" r="26" fill="none" stroke="#5E534B" strokeWidth="1.5" strokeDasharray="5 4" />
-      <path d="M60 60 H540 V180 H556 V360 H60 Z" fill="none" stroke="#221C18" strokeWidth="8" />
-      <rect x="55" y="66" width="10" height="56" fill="#F3ECDF" />
-      <path d="M56.5 66 V122 M63.5 66 V122" stroke="#221C18" strokeWidth="1.5" />
-      <rect x="535" y="66" width="10" height="56" fill="#F3ECDF" />
-      <path d="M536.5 66 V122 M543.5 66 V122" stroke="#221C18" strokeWidth="1.5" />
-      <rect x="551" y="196" width="10" height="148" fill="#F3ECDF" />
-      <path d="M552 344 H404" stroke="#221C18" strokeWidth="2" />
-      <path d="M404 344 A148 148 0 0 1 552 196" fill="none" stroke="#5E534B" strokeWidth="1" strokeDasharray="4 4" />
+      <rect
+        x="90"
+        y="64"
+        width="100"
+        height="40"
+        rx="4"
+        fill="none"
+        stroke="var(--jw-ink-muted)"
+        strokeWidth="1.5"
+      />
+      <ellipse cx="140" cy="148" rx="37" ry="44" fill="none" stroke="var(--jw-ink-muted)" strokeWidth="1.5" />
+      <rect
+        x="215"
+        y="64"
+        width="240"
+        height="105"
+        fill="var(--jw-paper-shade)"
+        stroke="var(--jw-ink-muted)"
+        strokeWidth="1.5"
+      />
+      <ellipse cx="335" cy="114" rx="48" ry="28" fill="none" stroke="var(--jw-ink-muted)" strokeWidth="1.5" />
+      <path d="M221 69 H449" stroke="var(--jw-orchid)" strokeWidth="4" />
+      <circle
+        cx="170"
+        cy="262"
+        r="26"
+        fill="none"
+        stroke="var(--jw-ink-muted)"
+        strokeWidth="1.5"
+        strokeDasharray="5 4"
+      />
+      <path d="M60 60 H540 V180 H556 V360 H60 Z" fill="none" stroke="var(--jw-ink)" strokeWidth="8" />
+      <rect x="55" y="66" width="10" height="56" fill="var(--jw-paper)" />
+      <path d="M56.5 66 V122 M63.5 66 V122" stroke="var(--jw-ink)" strokeWidth="1.5" />
+      <rect x="535" y="66" width="10" height="56" fill="var(--jw-paper)" />
+      <path d="M536.5 66 V122 M543.5 66 V122" stroke="var(--jw-ink)" strokeWidth="1.5" />
+      <rect x="551" y="196" width="10" height="148" fill="var(--jw-paper)" />
+      <path d="M552 344 H404" stroke="var(--jw-ink)" strokeWidth="2" />
+      <path
+        d="M404 344 A148 148 0 0 1 552 196"
+        fill="none"
+        stroke="var(--jw-ink-muted)"
+        strokeWidth="1"
+        strokeDasharray="4 4"
+      />
       <text x="140" y="214" textAnchor="middle" style={note}>
         Toilet
       </text>
@@ -80,14 +111,17 @@ export default function GalleryMap({objects, categories, gallery}) {
   const countLabel = selectedLabel
     ? count
       ? `${count} ${count === 1 ? 'work' : 'works'} in ${selectedLabel}`
-      : `No works on view in ${selectedLabel}`
-    : `${count} works on view`;
+      : `No mapped works in ${selectedLabel}`
+    : `${count} ${count === 1 ? 'work' : 'works'} on the map`;
   const confirmed = placed.every((o) => o.location?.position_confirmed);
 
   return (
     <div>
       <div className="jw-chips" role="group" aria-label="Filter by category">
-        {[{key: 'all', label: 'All works'}, ...categories].map((c) => (
+        {[
+          {key: 'all', label: 'All works'},
+          ...categories.filter((c) => placed.some((o) => o.category === c.key)),
+        ].map((c) => (
           <button
             key={c.key}
             type="button"
@@ -114,13 +148,15 @@ export default function GalleryMap({objects, categories, gallery}) {
             ))}
           </div>
           <figcaption>
-            Double lines: windows. Dashed circle: ceiling light and fan. Approx. {gallery.width_ft} × {gallery.depth_ft}{' '}
-            ft, {gallery.ceiling_ft} ft ceiling.
+            Double lines: windows. Dashed circle: ceiling light and fan. Approx. {gallery.width_ft} ×{' '}
+            {gallery.depth_ft} ft, {gallery.ceiling_ft} ft ceiling.
             {!confirmed && ' Positions are provisional until each work is hung.'}
           </figcaption>
         </figure>
         <div className="jw-map__list">
-          <p className="jw-muted">{countLabel}</p>
+          <p className="jw-muted" aria-live="polite">
+            {countLabel}
+          </p>
           <ol>
             {placed.map((o) => (
               <li key={o.slug} className={isActive(o) ? '' : 'jw-dim'}>
@@ -135,6 +171,7 @@ export default function GalleryMap({objects, categories, gallery}) {
                       o.artist?.name || 'Artist to be confirmed',
                       categoryLabel(categories, o.category),
                       WALL_LABEL[o.location.wall],
+                      o.status === 'draft' && 'In cataloguing',
                     ]
                       .filter(Boolean)
                       .join(' · ')}

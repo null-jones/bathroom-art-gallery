@@ -59,3 +59,9 @@ export function artistLine(artist) {
 export function displayTitle(object) {
   return object.title || 'Untitled';
 }
+
+// Keep the journal and next-work navigation in the same order.
+export function journalOrder(objects, featured) {
+  const rank = (o) => (o.status === 'draft' ? 2 : o.slug === featured ? 0 : 1);
+  return [...objects].sort((a, b) => rank(a) - rank(b));
+}
