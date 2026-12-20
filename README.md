@@ -17,6 +17,8 @@ placard generator and its standards.
 The standards for cataloguing, placards, hanging and lighting are published on
 the site under **Standards** (source: `website/docs/`).
 
+Track the room survey, artwork capture, digital twin and design decisions in the [gallery project plan](GALLERY_PLAN.md).
+
 ## Working on it
 
 Website (Node 20 or later):
