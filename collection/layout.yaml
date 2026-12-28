@@ -1,0 +1,44 @@
+# Study only. Each row gives centre along wall, centre above floor, outer
+# width, outer height (mm), finish and optional projection from wall (mm).
+# North/south start at west. East/west start at north. Case contents share
+# a single position. No entry here confirms a catalogue measurement.
+north:
+  square-monochrome: [365, 2770, 550, 560, ebony]
+  propagation-ii: [430, 2110, 435, 540, ebony]
+  round-mirror: [320, 1560, 280, 280, round]
+  tractor: [160, 1240, 290, 245, gold]
+  evergreen-on-rock: [425, 1160, 175, 220, ebony]
+  diagonal-lines: [2070, 2220, 355, 445, ebony]
+  dragonette-001: [2110, 1840, 210, 205, panel]
+  radishes: [2110, 1600, 165, 205, oak]
+  fossil-1: [2120, 1230, 220, 190, specimen]
+  folding-frame: [1800, 930, 260, 175, ebony, 140]
+east:
+  acrylic-pour: [1010, 2650, 410, 520, panel]
+  veiled-bust: [210, 1730, 140, 300, panel, -115]
+  forest: [485, 1990, 160, 235, ebony]
+  barred-feather: [240, 1430, 370, 55, panel, 65]
+  red-stone: [145, 1240, 90, 75, panel, 25]
+  fossil-2: [310, 1240, 95, 80, specimen]
+south:
+  autumn-stream: [420, 2390, 560, 640, ebony]
+  sailboats: [1220, 2390, 630, 565, gold]
+  emma-and-frank-de-burgh: [1630, 1550, 605, 730, ebony]
+  irene-woodward: [810, 1550, 590, 730, ebony]
+  coin-case: [245, 1660, 340, 310, case]
+  wellner-advertisement: [280, 1280, 180, 360, panel]
+  monogram-plate: [455, 1190, 100, 145, oak]
+west:
+  soothing: [755, 2880, 930, 330, panel]
+  pink-portrait: [1160, 2320, 390, 520, ebony]
+  winter-halo: [705, 2490, 275, 340, ebony]
+  skull-and-flowers: [750, 2140, 230, 275, ebony]
+  skunk-and-fairies: [1270, 1710, 165, 215, ebony]
+  forest-rider: [1270, 1460, 155, 195, ebony]
+  moon-fairy: [1270, 1205, 165, 220, ebony]
+  unicorn-and-starlings: [925, 1690, 335, 425, ebony]
+  pumpkin-house: [955, 1270, 265, 335, ebony]
+  moonlit-moth: [600, 1770, 160, 210, ebony]
+  red-mat: [615, 1340, 200, 250, oak]
+  window-pendant: [230, 2010, 110, 245, panel, -85]
+  windowsill-frame: [175, 1665, 125, 170, ebony, -85]

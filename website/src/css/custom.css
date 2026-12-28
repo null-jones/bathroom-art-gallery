@@ -346,6 +346,8 @@ h2.jw-rule-heading {
   align-items: flex-start;
 }
 
+#map, #walk { scroll-margin-top: var(--ifm-navbar-height); }
+
 .jw-map__plan {
   flex: 999 1 520px;
   min-width: 0;
@@ -374,7 +376,14 @@ h2.jw-rule-heading {
   min-width: 0;
 }
 
-.jw-map__list ol {
+.jw-map__list summary {
+  padding-block: 0.5rem;
+  border-top: 1px solid var(--jw-rule);
+  cursor: pointer;
+}
+
+.jw-map__list ol,
+.jw-map__list ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -488,12 +497,12 @@ h2.jw-rule-heading {
   border-bottom: 1px solid var(--jw-rule);
 }
 
-/* 3D viewer slot ---------------------------------------------------------- */
+/* Interactive room -------------------------------------------------------- */
 
 .jw-walk {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
-  gap: 3.5rem;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  column-gap: clamp(1.25rem, 4vw, 4rem);
   align-items: center;
 }
 
@@ -501,22 +510,10 @@ h2.jw-rule-heading {
   font-size: 2.2rem;
 }
 
-.jw-viewer-slot {
-  background: var(--jw-wall);
-  border: 1px solid var(--jw-orchid);
-  aspect-ratio: 16 / 10;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-}
+.jw-walk .jw-pill { margin-bottom: 1rem; }
 
-.jw-viewer-slot img {
-  background: var(--jw-paper);
-  padding: 6px;
-  height: 72px;
-  width: auto;
+@media (max-width: 840px) {
+  .jw-walk { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; }
 }
 
 /* Visit ------------------------------------------------------------------- */

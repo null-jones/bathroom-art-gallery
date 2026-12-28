@@ -60,6 +60,12 @@ export function displayTitle(object) {
   return object.title || 'Untitled';
 }
 
+export function displayArtist(object) {
+  if (object.artist?.name) return object.artist.name;
+  if (['fossils-geology', 'numismatics'].includes(object.category)) return null;
+  return 'Artist to be confirmed';
+}
+
 // Keep the journal and next-work navigation in the same order.
 export function journalOrder(objects, featured) {
   const rank = (o) => (o.status === 'draft' ? 2 : o.slug === featured ? 0 : 1);

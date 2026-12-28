@@ -1,0 +1,66 @@
+title: "[Ships Colonies & Commerce halfpenny]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "c. 1835 (case label)"
+medium: Copper
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: ships-commerce.jpg
+image_alt: Copper-coloured token with SHIPS COLONIES & COMMERCE in four lines.
+image_note: Display case detail
+
+label: >-
+  Merchants helped fill a shortage of small change with copper tokens. This one
+  gives four lines to the language of seaborne trade and no space at all to its
+  value. It passed as a halfpenny.
+description: |-
+  The words SHIPS COLONIES & COMMERCE identify a family of tokens popular on
+  Prince Edward Island. The Bank of Canada dates the group to about 1830–1860.
+  The original case label suggests about 1835. The tokens carry no year, and even
+  the shape of the ampersand can help distinguish one die from another.
+
+  By the early 1860s, smugglers were shipping island tokens to Newfoundland
+  by the barrel. A halfpenny bought more there, and local tokens cost more
+  to make because they contained more copper. The Newfoundland government
+  eventually banned the lighter island tokens.
+artist_bio: null
+references:
+  - title: "Bank of Canada Review · Ships Colonies & Commerce, 1830–1860"
+    url: "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/bank/english/eaug75.htm?nodisclaimer=1"
+  - title: "Bank of Canada Museum · A merchant halfpenny, 1830–1835"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1966.0160.02412.000/canada-unknown-12-penny-1835"
+  - title: "Numista · Halfpenny with a barred ampersand"
+    url: "https://en.numista.com/82399"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

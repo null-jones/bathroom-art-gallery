@@ -1,0 +1,46 @@
+title: "[Fossil 1, ribbed impression]"
+accession_number: null
+status: draft
+category: fossils-geology
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: null
+medium: Fossil
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: Found by Ellie Jones, c. 2024
+acquisition:
+  method: found
+  source: Residential gravel in Calgary
+  year: "c. 2024"
+provenance: >-
+  Around 2024, Ellie Jones found this specimen in residential gravel in
+  Calgary. It remains unaltered. Its geological origin and age are unknown.
+
+location:
+  wall: north
+  along_ft: null
+  position_confirmed: false
+
+image: fossil-1.jpg
+image_alt: A triangular ochre fragment with a fan of curved ridges on a dark ground.
+image_note: Reference photograph
+
+label: null
+description: A row of curved ribs crosses the wider end of this triangular fragment. Pale patches cover part of the ribbed surface.
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

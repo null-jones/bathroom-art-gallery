@@ -7,16 +7,16 @@ sidebar_position: 5
 
 ## The gallery
 
-One room, approximately 8 ft east–west by 5 ft north–south, with a 9 ft
-ceiling. The details are in `collection/gallery.yaml` and drawn on the home
-page map.
+The [3D gallery](/gallery) uses provisional dimensions from the room scan.
+The main floor is about 2350 × 1440 mm with a 3100 mm ceiling. Check the
+scale and all openings with a tape before planning any fixings.
 
-| Wall | Length | Features | Hanging space |
-| --- | --- | --- | --- |
-| North | 8 ft | Toilet near the west corner; vanity (about 4 ft) beside it, with mirror and vanity light above | Above the toilet only |
-| East | 5 ft | Narrow window (about 1 × 4 ft) at the north end; entrance to the south, set slightly back | Very little |
-| South | 8 ft | None | **Main hanging wall** |
-| West | 5 ft | Narrow window (about 1 × 4 ft) at the north end | About 4 ft south of the window |
+| Wall | Estimated span | Features |
+| --- | --- | --- |
+| North | 2350 mm | Toilet near the west corner and a vanity about 1180 mm wide with a mirror and lights |
+| East | 1440 mm north to south | Narrow window at the north end and an entrance recessed about 180 mm |
+| South | 2530 mm | Main hanging wall including the [coin case](/coins) |
+| West | 1440 mm | Narrow window at the north end and a group of framed prints |
 
 The ceiling light and exhaust fan are towards the west.
 

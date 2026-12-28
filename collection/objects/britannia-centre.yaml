@@ -1,0 +1,61 @@
+title: "[Britain, probable cartwheel penny]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "Probably 1797"
+medium: Copper
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: britannia-centre.jpg
+image_alt: A large coin with a broad raised rim and a seated figure crossed by a reflection.
+image_note: Display case detail
+
+label: >-
+  On the broad rim of a “cartwheel”, the letters sink into the copper. This
+  protected the inscription from wear and made forgery harder. Matthew Boulton
+  struck these coins at his Soho Mint in Birmingham.
+description: >-
+  The broad rim surrounding Britannia points to the 1797 issue of George III. Both
+  the penny and twopence carry this design. The smaller piece weighed one ounce
+  and the larger two. The proportions here favour the penny, about 36 mm across,
+  over the 41 mm twopence. Look for SOHO beneath the shield.
+artist_bio: null
+references:
+  - title: "Royal Mint Museum · The cartwheel penny and twopence"
+    url: "https://www.royalmintmuseum.org.uk/journal/curators-corner/penny/"
+  - title: "Museums Victoria · George III penny, 1797"
+    url: "https://collections.museumsvictoria.com.au/items/57781"
+  - title: "Numista · George III cartwheel twopence"
+    url: "https://en.numista.com/1287"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

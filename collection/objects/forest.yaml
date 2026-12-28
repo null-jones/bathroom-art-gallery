@@ -1,0 +1,47 @@
+title: "[Dense forest]"
+accession_number: null
+status: draft
+category: photography
+
+artist:
+  name: Ellie Jones
+  nationality: null
+  dates: null
+
+date: null
+medium: Gelatin silver print on resin-coated paper from black-and-white film
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: null
+acquisition:
+  method: made
+  source: null
+  year: null
+provenance: null
+
+location:
+  wall: east
+  along_ft: null
+  position_confirmed: false
+
+image: forest.jpg
+image_alt: Monochrome view of closely spaced evergreen trees covering a slope.
+image_note: Reference photograph
+
+label: >-
+  Ellie Jones photographed this densely wooded slope at White Buddha in
+  Kananaskis. A second photograph from the same location, on the north wall,
+  shows a lone evergreen on a rocky ledge.
+description: null
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

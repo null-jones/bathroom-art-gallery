@@ -1,126 +1,80 @@
-// Plan of the gallery with a numbered marker for each work that has a
-// location, and a category filter. Plan geometry is drawn at 60 px per foot
-// inside a 600 x 420 viewBox; the room occupies x 60-540, y 60-360.
-
 import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
-import {categoryLabel, displayTitle, WALL_LABEL} from '@site/src/lib/collection';
+import {categoryLabel, displayArtist, displayTitle, WALL_LABEL} from '@site/src/lib/collection';
 
-const PX = 60;
-const X0 = 60;
-const Y0 = 60;
-
-function markerPosition(location, gallery) {
-  const {wall, along_ft: along = 0} = location;
-  const w = gallery.width_ft * PX;
-  const d = gallery.depth_ft * PX;
-  const points = {
-    north: [X0 + along * PX, Y0],
-    south: [X0 + along * PX, Y0 + d],
-    west: [X0, Y0 + along * PX],
-    east: [X0 + w, Y0 + along * PX],
-  };
-  const [x, y] = points[wall];
-  return {left: `${(x / 600) * 100}%`, top: `${(y / 420) * 100}%`};
+// Millimetres from the north-west corner, shared by the plan and pins.
+function projection(s) {
+  const scale = Math.min(470 / (s.width + s.recess.depth), 275 / s.depth);
+  return {scale, x: (600 - (s.width + s.recess.depth) * scale) / 2, y: (420 - s.depth * scale) / 2};
 }
 
-function Plan() {
-  const label = {fontFamily: 'var(--jw-font-text)', fontSize: 15, letterSpacing: '0.24em', fill: 'var(--jw-ink)'};
-  const note = {fontFamily: 'var(--jw-font-text)', fontSize: 14, fill: 'var(--jw-ink-muted)'};
+function markerPosition(location, s) {
+  const {scale, x, y} = projection(s);
+  const along = location.along_ft * 304.8;
+  const points = {
+    north: [along, 0],
+    south: [along, s.depth],
+    west: [0, along],
+    east: [s.width + (along >= s.recess.start ? s.recess.depth : 0), along],
+  };
+  const [dx, dy] = points[location.wall];
+  return {left: `${(x + dx * scale) / 6}%`, top: `${(y + dy * scale) / 4.2}%`};
+}
+
+function Plan({survey: s}) {
+  const {scale, x, y} = projection(s);
+  const {width: w, depth: d, recess: r, door, vanity: v, toilet: t, mirror: m} = s;
+  const east = w + r.depth;
+  const note = {fontFamily: 'var(--jw-font-text)', fontSize: 14, fill: 'var(--jw-ink)'};
   return (
-    <svg
-      viewBox="0 0 600 420"
-      role="img"
-      aria-label="Plan of the gallery: toilet near the west corner and vanity with mirror beside it on the north wall, narrow windows at the north ends of the east and west walls, the entrance on the east wall, and a ceiling light and fan towards the west">
-      <rect
-        x="90"
-        y="64"
-        width="100"
-        height="40"
-        rx="4"
-        fill="none"
-        stroke="var(--jw-ink-muted)"
-        strokeWidth="1.5"
-      />
-      <ellipse cx="140" cy="148" rx="37" ry="44" fill="none" stroke="var(--jw-ink-muted)" strokeWidth="1.5" />
-      <rect
-        x="215"
-        y="64"
-        width="240"
-        height="105"
-        fill="var(--jw-paper-shade)"
-        stroke="var(--jw-ink-muted)"
-        strokeWidth="1.5"
-      />
-      <ellipse cx="335" cy="114" rx="48" ry="28" fill="none" stroke="var(--jw-ink-muted)" strokeWidth="1.5" />
-      <path d="M221 69 H449" stroke="var(--jw-orchid)" strokeWidth="4" />
-      <circle
-        cx="170"
-        cy="262"
-        r="26"
-        fill="none"
-        stroke="var(--jw-ink-muted)"
-        strokeWidth="1.5"
-        strokeDasharray="5 4"
-      />
-      <path d="M60 60 H540 V180 H556 V360 H60 Z" fill="none" stroke="var(--jw-ink)" strokeWidth="8" />
-      <rect x="55" y="66" width="10" height="56" fill="var(--jw-paper)" />
-      <path d="M56.5 66 V122 M63.5 66 V122" stroke="var(--jw-ink)" strokeWidth="1.5" />
-      <rect x="535" y="66" width="10" height="56" fill="var(--jw-paper)" />
-      <path d="M536.5 66 V122 M543.5 66 V122" stroke="var(--jw-ink)" strokeWidth="1.5" />
-      <rect x="551" y="196" width="10" height="148" fill="var(--jw-paper)" />
-      <path d="M552 344 H404" stroke="var(--jw-ink)" strokeWidth="2" />
-      <path
-        d="M404 344 A148 148 0 0 1 552 196"
-        fill="none"
-        stroke="var(--jw-ink-muted)"
-        strokeWidth="1"
-        strokeDasharray="4 4"
-      />
-      <text x="140" y="214" textAnchor="middle" style={note}>
-        Toilet
-      </text>
-      <text x="335" y="190" textAnchor="middle" style={note}>
-        Vanity, mirror above
-      </text>
-      <text x="486" y="300" textAnchor="middle" style={note}>
-        Entrance
-      </text>
-      <text x="300" y="34" textAnchor="middle" style={label}>
-        NORTH
-      </text>
-      <text x="300" y="400" textAnchor="middle" style={label}>
-        SOUTH
-      </text>
-      <text x="24" y="210" textAnchor="middle" transform="rotate(-90 24 210)" style={label}>
-        WEST
-      </text>
-      <text x="584" y="210" textAnchor="middle" transform="rotate(90 584 210)" style={label}>
-        EAST
-      </text>
+    <svg viewBox="0 0 600 420" role="img" aria-label="Estimated floor plan with the vanity and toilet to the north, a recessed east entrance and two narrow windows.">
+      <g transform={`translate(${x} ${y}) scale(${scale})`} stroke="var(--jw-ink-muted)" strokeWidth="8" fill="none">
+        <rect x={t.centre - t.width / 2} y="28" width={t.width} height="190" rx="24" />
+        <ellipse cx={t.centre} cy={t.depth - 236} rx={t.width * .45} ry="236" />
+        <rect x={v.start} y="0" width={v.width} height={v.depth} fill="var(--jw-paper-shade)" />
+        <ellipse cx={s.basin.centre} cy={s.basin.projection} rx={s.basin.width / 2} ry={s.basin.depth / 2} />
+        <path d={`M0 0 H${w} V${r.start} H${east} V${door.start} M${east} ${door.start + door.width} V${d} H0 V0`}
+          stroke="var(--jw-ink)" strokeWidth="32" />
+        <path d={`M${m.start} 30 h${m.width}`} stroke="var(--jw-orchid)" strokeWidth="22" />
+        {Object.entries(s.windows).map(([side, win]) => (
+          <rect key={side} x={(side === 'east' ? w : 0) - 20} y={win.start} width="40" height={win.width} fill="var(--jw-paper)" />
+        ))}
+        <path d={`M${east} ${door.start} v${door.width}`} strokeDasharray="25 16" />
+      </g>
+      <g textAnchor="middle" style={note}>
+        <text x={x + t.centre * scale} y={y + t.depth * scale + 18}>Toilet</text>
+        <text x={x + (v.start + v.width/2) * scale} y={y + v.depth * scale + 18}>Vanity</text>
+        <text x={600-x-48} y={y + (door.start + door.width/2) * scale}>Entrance</text>
+        <text x="300" y="42">NORTH · {w} mm</text>
+        <text x="300" y="391">SOUTH · {east} mm</text>
+        <text transform="translate(34 210) rotate(-90)">WEST · {d} mm</text>
+        <text transform="translate(572 210) rotate(90)">EAST</text>
+      </g>
     </svg>
   );
 }
 
 export default function GalleryMap({objects, categories, gallery}) {
   const [selected, setSelected] = useState('all');
-  const placed = objects.filter((o) => o.map_number).sort((a, b) => a.map_number - b.map_number);
+  const located = objects.filter((o) => WALL_LABEL[o.location?.wall]);
+  const placed = located.filter((o) => o.map_number).sort((a, b) => a.map_number - b.map_number);
   const isActive = (o) => selected === 'all' || o.category === selected;
-  const count = placed.filter(isActive).length;
+  const unmeasured = located.filter((o) => !o.map_number && isActive(o));
+  const count = placed.filter(isActive).length + unmeasured.length;
   const selectedLabel = selected === 'all' ? null : categoryLabel(categories, selected);
   const countLabel = selectedLabel
     ? count
       ? `${count} ${count === 1 ? 'work' : 'works'} in ${selectedLabel}`
       : `No mapped works in ${selectedLabel}`
-    : `${count} ${count === 1 ? 'work' : 'works'} on the map`;
-  const confirmed = placed.every((o) => o.location?.position_confirmed);
+    : `${count} ${count === 1 ? 'work' : 'works'} with a recorded wall`;
+  const confirmed = located.every((o) => o.location.position_confirmed);
 
   return (
     <div>
       <div className="jw-chips" role="group" aria-label="Filter by category">
         {[
           {key: 'all', label: 'All works'},
-          ...categories.filter((c) => placed.some((o) => o.category === c.key)),
+          ...categories.filter((c) => located.some((o) => o.category === c.key)),
         ].map((c) => (
           <button
             key={c.key}
@@ -135,22 +89,23 @@ export default function GalleryMap({objects, categories, gallery}) {
       <div className="jw-map">
         <figure className="jw-map__plan">
           <div className="jw-map__canvas">
-            <Plan />
+            <Plan survey={gallery.survey} />
             {placed.map((o) => (
               <Link
                 key={o.slug}
                 to={`/collection/${o.slug}`}
                 className={`jw-marker ${isActive(o) ? '' : 'jw-marker--dim'}`}
-                style={markerPosition(o.location, gallery)}
+                style={markerPosition(o.location, gallery.survey)}
                 aria-label={`${o.map_number}: ${displayTitle(o)}`}>
                 {o.map_number}
               </Link>
             ))}
           </div>
           <figcaption>
-            Double lines: windows. Dashed circle: ceiling light and fan. Approx. {gallery.width_ft} ×{' '}
-            {gallery.depth_ft} ft, {gallery.ceiling_ft} ft ceiling.
-            {!confirmed && ' Positions are provisional until each work is hung.'}
+            Double lines mark windows. The dashed line marks the door. Scan estimates include a{' '}
+            {gallery.survey.recess.depth} mm recess and a {gallery.survey.height} mm ceiling.{' '}
+            <Link to="/gallery">View the 3D model</Link>.
+            {!confirmed && ' Positions are provisional. Only works with a recorded distance along the wall have pins.'}
           </figcaption>
         </figure>
         <div className="jw-map__list">
@@ -168,7 +123,7 @@ export default function GalleryMap({objects, categories, gallery}) {
                   <br />
                   <span className="jw-muted">
                     {[
-                      o.artist?.name || 'Artist to be confirmed',
+                      displayArtist(o),
                       categoryLabel(categories, o.category),
                       WALL_LABEL[o.location.wall],
                       o.status === 'draft' && 'In cataloguing',
@@ -180,6 +135,24 @@ export default function GalleryMap({objects, categories, gallery}) {
               </li>
             ))}
           </ol>
+          {unmeasured.length > 0 && <p className="jw-muted">Awaiting measurements</p>}
+          {Object.entries(WALL_LABEL).map(([wall, label]) => {
+            const works = unmeasured.filter((o) => o.location.wall === wall);
+            if (!works.length) return null;
+            return (
+              <details key={wall}>
+                <summary>{label} ({works.length})</summary>
+                <Link to={`/gallery?wall=${wall}`}>See this wall in 3D →</Link>
+                <ul>
+                  {works.map((o) => (
+                    <li key={o.slug}>
+                      <Link to={`/collection/${o.slug}`}>{displayTitle(o)}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            );
+          })}
         </div>
       </div>
     </div>

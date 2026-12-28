@@ -17,3 +17,8 @@ website/.cache-loader/
 
 # OS
 .DS_Store
+
+# Private room scans, original photographs and floor plan
+/bathroom_data_dump/
+# The working Blender scene includes the private survey and adjoining space.
+/output/private/

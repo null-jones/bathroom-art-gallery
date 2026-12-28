@@ -16,6 +16,8 @@ entered once. Copy `collection/objects/_template.yaml` to start a record.
   the gap in `[BRACKETS]`. Nothing is filled in by guesswork.
 - **Keep the source.** Measurements are entered in the unit they were taken
   in; conversions are calculated, never typed.
+- Add public sources to `references` as a list of entries with a `title` and
+  an absolute `url`. Identify dates taken from an old label in the date field.
 - **The slug is permanent.** The file name (`sailboats.yaml`) is the web
   address (`/collection/sailboats`) that printed QR codes point to. Do not
   rename it once a placard has been printed.
@@ -80,6 +82,7 @@ Works on paper category; their light class is high.
 | `provenance` | Ownership history, earliest first, as far as known |
 | `location` | Wall (`north`, `east`, `south`, `west`), distance along it in feet, and whether that position is confirmed |
 | `image`, `image_alt` | Photograph file and a plain description of what it shows |
+| `image_note` | Optional public caption for a reference photograph or scan view. Clear it when replacing the image. |
 | `label` | Placard text, 50 words or fewer |
 | `description`, `artist_bio` | Longer text for the website |
 | `audio` | Stop number, audio file, narrator and transcript |

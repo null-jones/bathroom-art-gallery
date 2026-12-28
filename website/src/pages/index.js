@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import ExhibitionList from '@site/src/components/ExhibitionList';
+import HomeGallery from '@site/src/components/RoomViewer/HomeGallery';
 import GalleryMap from '@site/src/components/GalleryMap';
 import {displayTitle, useCollection} from '@site/src/lib/collection';
 
@@ -25,7 +26,7 @@ function Hero({featured, established, count}) {
             </h1>
             <p>
               {featured?.slug === 'sailboats'
-                ? 'Start with a harbour painted by Ellie Jones’s great-grandmother, Imelda “Moe” Wellner.'
+                ? 'Start with a sailing scene by Ellie Jones’s great-grandmother, Imelda “Moe” Wellner.'
                 : 'Discover the art and objects in our private collection.'}
             </p>
             <Link className="jw-pill" to={target}>
@@ -75,6 +76,8 @@ export default function Home() {
           count={objects.filter((o) => o.status === 'on-view').length}
         />
 
+        <HomeGallery />
+
         <section className="jw-band jw-band--shade" id="map">
           <div className="jw-container jw-section">
             <div className="jw-rule-heading jw-rule-heading--row">
@@ -89,21 +92,6 @@ export default function Home() {
             <p className="jw-eyebrow">Exhibitions</p>
             <h2>Temporary exhibitions</h2>
             <ExhibitionList exhibitions={exhibitions} />
-          </div>
-        </section>
-
-        <section className="jw-container jw-section jw-walk" id="walk">
-          <div>
-            <p className="jw-eyebrow jw-eyebrow--accent">In preparation</p>
-            <h2>Walk the gallery</h2>
-            <p className="jw-lede">
-              A three-dimensional capture of the gallery will let you look around the room, approach each work and
-              open its catalogue record, wherever you are.
-            </p>
-          </div>
-          <div className="jw-viewer-slot" aria-label="3D gallery viewer, in preparation">
-            <img src={useBaseUrl('/img/favicon.svg')} alt="" aria-hidden="true" />
-            <span className="jw-eyebrow">3D gallery viewer</span>
           </div>
         </section>
 

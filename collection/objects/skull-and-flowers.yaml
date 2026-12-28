@@ -1,0 +1,47 @@
+title: "[Skull and yellow flowers]"
+accession_number: null
+status: draft
+category: prints
+
+artist:
+  name: Taylor Hudson
+  nationality: null
+  dates: null
+
+date: null
+medium: Print
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: null
+acquisition:
+  method: null
+  source: null
+  year: null
+provenance: null
+
+location:
+  wall: west
+  along_ft: null
+  position_confirmed: false
+
+image: skull-and-flowers.jpg
+image_alt: An animal skull surrounded by yellow flowers and green leaves against a dark circle.
+image_note: Reference photograph
+
+label: >-
+  Taylor Hudson frames an animal skull with yellow flowers and dark
+  green leaves. The flowers curve around the eye socket, and a few
+  loose petals fall below the pointed teeth.
+description: null
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

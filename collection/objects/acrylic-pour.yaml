@@ -1,15 +1,15 @@
-title: Acrylic Pour
+title: "[Acrylic Pour]"
 accession_number: null
 status: draft
 category: paintings
 
 artist:
-  name: null
+  name: Kathy Davis
   nationality: null
   dates: null
 
-date: null
-medium: Acrylic pour
+date: c. 2024
+medium: Poured acrylic on canvas
 dimensions:
   height: null
   width: null
@@ -17,22 +17,26 @@ dimensions:
   unit: in
   note: null
 
-credit_line: null
+credit_line: Housewarming gift
 acquisition:
-  method: null
+  method: gift
   source: null
   year: null
 provenance: null
 
 location:
-  wall: north
-  along_ft: 1.2
+  wall: east
+  along_ft: null
   position_confirmed: false
 
-image: null
-image_alt: null
+image: acrylic-pour.jpg
+image_alt: Bands of green, grey, pink and white curve diagonally across a vertical painting.
+image_note: Reference photograph
 
-label: null
+label: >-
+  Ellie and Sophia received this untitled painting by Kathy Davis as a
+  housewarming gift. The flowing bands of paint bring together their
+  favourite colours.
 description: null
 artist_bio: null
 

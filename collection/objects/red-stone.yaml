@@ -1,0 +1,44 @@
+title: "[Prince Edward Island sandstone]"
+accession_number: null
+status: draft
+category: fossils-geology
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: null
+medium: Red sandstone
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: Collected by Ellie Jones
+acquisition:
+  method: found
+  source: A beach on Prince Edward Island
+  year: null
+provenance: Ellie Jones collected this sandstone on a beach on Prince Edward Island.
+
+location:
+  wall: east
+  along_ft: null
+  position_confirmed: false
+
+image: red-stone.jpg
+image_alt: Rounded piece of red sandstone with a finely textured surface in a black compartment.
+image_note: Reference photograph
+
+label: null
+description: The sandstone remains as collected, without modification or treatment.
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

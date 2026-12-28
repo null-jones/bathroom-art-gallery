@@ -1,13 +1,13 @@
 import React, {useRef, useState} from 'react';
 
-export default function Viewer({image, title, alt}) {
+export default function Viewer({image, title, alt, note}) {
   const dialog = useRef(null);
   const [zoom, setZoom] = useState(false);
   return (
     <div className="jw-viewer">
       <button className="jw-enlarge" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
         <img src={image} alt={alt || title} />
-        <span>＋ Enlarge image</span>
+        <span>{note && `${note} · `}＋ Enlarge image</span>
       </button>
       <dialog
         ref={dialog}

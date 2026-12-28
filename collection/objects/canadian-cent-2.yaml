@@ -1,0 +1,61 @@
+title: "[Canada, large cent with wreath]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1908 (case label)"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: canadian-cent-2.jpg
+image_alt: A large coin with ONE CENT encircled by leaves.
+image_note: Display case detail
+
+label: >-
+  Maple leaves wind around a vine enclosing ONE CENT. The case dates this coin to
+  the year the Royal Mint opened its Ottawa branch. Countess Grey struck the
+  first cent at the opening on 2 January 1908.
+description: >-
+  The wreath continued across reigns. A coin dated 1908 would show Edward VII on
+  the other face, where the neighbouring large cent shows Victoria. Glare makes
+  the digits below ONE CENT difficult to read. The date and portrait together
+  would settle the attribution.
+artist_bio: null
+references:
+  - title: "Royal Canadian Mint · Opening the Ottawa mint"
+    url: "https://www.mint.ca/en/discover/canadian-circulation/1-cent"
+  - title: "Bank of Canada Museum · Edward VII cent, 1908"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1963.0016.00003.000/canada-edward-vii-1-cent-1908"
+  - title: "Numista · Edward VII large cent"
+    url: "https://en.numista.com/439"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

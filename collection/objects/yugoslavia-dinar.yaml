@@ -1,0 +1,61 @@
+title: "[Yugoslavia, probable dinar]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1963 (case label)"
+medium: Aluminium
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: yugoslavia-dinar.jpg
+image_alt: A small silver-coloured coin with an emblem inside a ring of lettering.
+image_note: Display case detail
+
+label: >-
+  Look closely at the torches in Yugoslavia’s coat of arms. An earlier emblem had
+  five. The Socialist Federal Republic’s 1963 dinar shows six torches burning
+  together in one flame.
+description: >-
+  The circular inscription and emblem fit the Yugoslav series. The original label
+  identifies one dinar, a coin 19.8 mm across. The 22.2 mm two-dinara piece
+  carries similar arms. The value and issue year are on the face hidden from
+  view.
+artist_bio: null
+references:
+  - title: "Numista · One dinar with six torches"
+    url: "https://en.numista.com/1097"
+  - title: "Numista · Two dinara with the same arms"
+    url: "https://en.numista.com/4870"
+  - title: "Numista · Earlier arms with five torches"
+    url: "https://en.numista.com/945"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

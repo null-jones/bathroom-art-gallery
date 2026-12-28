@@ -1,0 +1,61 @@
+title: "[Canada, small portrait cent]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1920 (case label)"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: canadian-cent-4.jpg
+image_alt: A small copper-coloured coin with a faint portrait.
+image_note: Display case detail
+
+label: >-
+  In 1920 Canada struck cents in two sizes. The diameter fell from 25.4 to 19.05
+  mm, a reduction of one quarter. The case places a cent from that first small
+  issue at the end of the row.
+description: >-
+  The faint left-facing portrait is consistent with George V. The small format is
+  easy to see beside the two large cents at the other end of the row. The
+  portrait alone does not distinguish 1920 from later years. The date sits
+  between two maple leaves on the other face.
+artist_bio: null
+references:
+  - title: "Royal Canadian Mint · Large and small cent specifications"
+    url: "https://www.mint.ca/en/discover/canadian-circulation/1-cent"
+  - title: "Bank of Canada Museum · The small cent of 1920"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1965.0136.05615.000/canada-george-v-1-cent-1920"
+  - title: "Numista · George V small cent"
+    url: "https://en.numista.com/436"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

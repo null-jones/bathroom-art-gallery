@@ -5,7 +5,7 @@ dates:
   end: null
 summary: null
 works:
-  # Not yet catalogued. Each becomes an objects/*.yaml record when acquired
-  # or borrowed for the exhibition.
   - title: Irene Woodward
+    slug: irene-woodward
   - title: Emma and Frank de Burgh
+    slug: emma-and-frank-de-burgh

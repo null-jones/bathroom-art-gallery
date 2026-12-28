@@ -1,0 +1,61 @@
+title: "[Laos, probable 20 cents]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1952"
+medium: Aluminium
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: laos-20-cents.jpg
+image_alt: A pierced coin with an elephant motif and 1952 beneath it.
+image_note: Display case detail
+
+label: >-
+  A three-headed elephant stands beneath a tiered parasol. The Kingdom of Laos
+  used this design on three pierced coins in 1952. The size of this example
+  suggests the middle value, 20 cents.
+description: >-
+  The Paris mint struck 10, 20 and 50 cents with the same central hole and royal
+  emblem. The three sizes are 23, 27 and 31 mm respectively. The case label gives
+  20 cents, consistent with the proportions here. The numeral on the other face
+  would confirm the value.
+artist_bio: null
+references:
+  - title: "Numista · Kingdom of Laos, 20 cents"
+    url: "https://en.numista.com/1299"
+  - title: "Numista · The smaller 10 cents"
+    url: "https://en.numista.com/2481"
+  - title: "Numista · The larger 50 cents"
+    url: "https://en.numista.com/4586"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

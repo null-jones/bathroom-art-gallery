@@ -1,0 +1,59 @@
+title: "[USSR, probable 10 kopecks]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1979 (case label)"
+medium: Copper alloy (probable)
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: ussr-10-kopecks.jpg
+image_alt: A pale coin bearing a hammer and sickle above the letters СССР.
+image_note: Display case detail
+
+label: >-
+  Above the letters СССР, a hammer and sickle cross a globe. On Soviet coins of
+  this period, a ribbon winds around the wheat in fifteen bands. Seven run up
+  each side and one joins them below.
+description: >-
+  This face identifies the Soviet Union. Several denominations shared the emblem.
+  The case lists 10 kopecks dated 1979, consistent with the small size of the
+  piece. A 10-kopeck coin of this series measures about 17.3 mm across. The
+  hidden face carries both the number and the year.
+artist_bio: null
+references:
+  - title: "Numista · Soviet 10 kopecks, 1961–1991"
+    url: "https://en.numista.com/764"
+  - title: "CCAT · Soviet 10 kopecks, 1979"
+    url: "https://www.ccat.su/coin/ussr-late/CuNi/10-kopeek/5211/6516/G"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null
