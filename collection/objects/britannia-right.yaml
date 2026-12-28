@@ -1,0 +1,59 @@
+title: "[Britain, one penny]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1904 (case label)"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: britannia-right.jpg
+image_alt: A seated figure flanked by the words ONE PENNY.
+image_note: Display case detail
+
+label: >-
+  Britannia sits between ONE and PENNY. Twelve of these pennies made a shilling,
+  and twenty shillings made a pound. Counted out in pennies, a pound meant
+  carrying 240 coins.
+description: >-
+  The slender bronze penny contrasts with the heavy copper cartwheel beside it.
+  Britain introduced bronze pennies in 1860. The date beneath Britannia appears
+  consistent with the case label’s 1904. A penny of that year carries Edward VII
+  facing right on its other side.
+artist_bio: null
+references:
+  - title: "Royal Mint Museum · A history of the penny"
+    url: "https://www.royalmintmuseum.org.uk/journal/curators-corner/penny/"
+  - title: "Numista · Edward VII penny"
+    url: "https://en.numista.com/857"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

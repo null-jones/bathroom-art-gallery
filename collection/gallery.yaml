@@ -1,4 +1,4 @@
-# The gallery. Approximate dimensions, in feet; update when measured.
+# Early planning estimates in feet. Retain until tape measurements are available.
 width_ft: 8   # east-west
 depth_ft: 5   # north-south
 ceiling_ft: 9
@@ -21,3 +21,23 @@ walls:
     features: Narrow window (about 1 x 4 ft) at the north end.
 ceiling:
   features: Combined light and exhaust fan towards the west.
+
+# Nominal millimetres from the room scan. See model/README.md before measuring.
+# The map and model use these together. No tape readings yet.
+survey:
+  width: 2350
+  depth: 1440
+  height: 3100
+  recess: {start: 580, depth: 180}
+  door: {start: 680, width: 690, height: 2010}
+  windows:
+    # Reveal is the estimated distance from the finished wall to the glass.
+    west: {start: 90, width: 270, sill: 1580, height: 960, reveal: 180}
+    east: {start: 80, width: 290, sill: 1580, height: 960, reveal: 220}
+  vanity: {start: 790, width: 1180, depth: 560, height: 840}
+  basin: {centre: 1145, projection: 290, width: 380, depth: 330}
+  toilet: {centre: 395, width: 420, depth: 690, height: 710}
+  mirror: {start: 800, width: 1130, sill: 1150, height: 780}
+  paper_holder: {along: 960, height: 630}
+  vanity_light: {centre: 1380, height: 2050}
+  ceiling_light: {east: 525, south: 740, diameter: 340}

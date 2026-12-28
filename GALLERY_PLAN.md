@@ -1,18 +1,18 @@
 # The J&W Collection gallery project
 
-**Next step** — Review the existing scans and photographs before arranging another capture session. Use *Radishes* to test the workflow from catalogue entry to virtual installation.
+**Next step** — Check the [3D study](model/README.md) against two perpendicular spans and the ceiling using the [survey sheet](output/pdf/room-survey.pdf). Measure *Radishes* and its frame separately.
 
 Tick items as they are verified. Add a dated note under Decisions for each agreed choice. Keep measurements and object facts in the [catalogue](collection/README.md) so the website and placards share the same records. An unchecked box means verification is pending.
 
 ## 1. Review what we have
 
-- [ ] Inspect the local `bathroom_data_dump/` folder. Identify the subject and scale of `12_19_2026.glb`, review both Fossil GLBs and match photos to walls or objects. List missing views before reshooting.
+- [x] Review the local `bathroom_data_dump/` folder. See the [survey notes and missing views](collection/INVENTORY.md#survey-notes) for the room mesh, nominal scale, both fossil models and photo matches. Physical scale checks are still pending.
 - [ ] Choose a private, backed-up home for scans, original photos, condition reports and provenance documents. Keep raw captures out of public Git history. Review reflections, location metadata and personal details before publishing derivatives.
 - [ ] Review the local `brand/explorations/` studies alongside the [brand standards](website/docs/brand.mdx). Shortlist two or three combinations of wall colour, trim, frame finishes and placard design to test in the room.
 
 ## 2. Survey the powder room
 
-Start with the iPhone 15 Pro Max and a tape measure. The [gallery plan](collection/gallery.yaml) currently estimates 8 × 5 ft with a 9 ft ceiling. Treat these as provisional.
+The [survey](collection/gallery.yaml) estimates 2350 × 1440 mm with a 3100 mm ceiling. The original 8 × 5 × 9 ft estimate remains for comparison. Check both against physical measurements.
 
 - [ ] Photograph the room as found from the doorway, then each wall straight on, the floor and ceiling. Record daylight only, vanity only where possible, all lights on and evening conditions. Note bulbs and fixture settings.
 - [ ] If coverage is missing, clear clutter, cover the mirror temporarily and use [Polycam Space Mode](https://learn.poly.cam/hc/en-us/articles/36655587097620-How-to-Use-Space-Mode-with-LiDAR-enabled-devices). Move slowly at several heights. Check corners, window recesses, the entrance and beneath the vanity. Save the original capture, textured mesh and available floor plans. Check export options before paying.
@@ -34,6 +34,9 @@ For each feature record wall, distance to near edge, width, bottom height above 
 
 ## 4. Build and validate the digital twin
 
+- [x] Create a first [editable scene and web model](model/README.md) using provisional dimensions. Include all 53 wall-assigned records and keep the private scan separate from the website.
+- [x] Integrate the current room into the home page, link each placed catalogue record to its location and verify the viewer on desktop and mobile.
+
 - [ ] Import the survey mesh into Blender as a reference. Build editable walls, openings, trim and fixtures at measured scale. Keep reference, architecture, fixtures, artworks, placards, lights and cameras in separate collections.
 - [ ] Apply the corrected photograph to a measured frame model with separate glazing. Place *Radishes* and its placard on the south wall as a trial. Keep proposed placements separate from confirmed catalogue locations.
 - [ ] Reproduce current finishes and lighting. Save doorway, vanity, seated and south-wall views. Compare renders with matching photographs and correct scale, sightlines and reflections before testing designs.
@@ -42,14 +45,7 @@ For each feature record wall, distance to near edge, width, bottom height above 
 
 ## 5. Complete the collection
 
-Track each milestone with a date or a link. Use “pending” until verified and add rows for newly identified objects.
-
-| Work | Record and dimensions | Photos and condition | Model checked | Placement confirmed |
-| --- | --- | --- | --- | --- |
-| [Radishes](collection/objects/radishes.yaml) | Pending | Pending | Pending | Pending |
-| [Sailboats](collection/objects/sailboats.yaml) | Pending | Pending | Pending | Pending |
-| [Soothing](collection/objects/soothing.yaml) | Pending | Pending | Pending | Pending |
-| [Acrylic Pour](collection/objects/acrylic-pour.yaml) | Pending | Pending | Pending | Pending |
+Track dimensions, photography and condition, models and confirmed placements in the [wall-by-wall inventory](collection/INVENTORY.md). Add a row for each new record.
 
 - [ ] Reconcile the physical inventory with the [cataloguing standards](website/docs/cataloguing.md). Repeat the pilot for flat works.
 - [ ] For dimensional objects, try photogrammetry with a stationary subject, diffuse lighting and 60–120 overlapping photos across three elevations. Inspect holes and surface detail, check against measured dimensions and export a textured GLB. Model transparent or reflective parts manually if needed.
@@ -67,3 +63,5 @@ Later options include an interactive Three.js gallery, archived exhibition layou
 
 | Date | Decision and rationale | Supporting file or measurement |
 | --- | --- | --- |
+| 2026-12-19 | Confirmed the two acrylic pours, the monogram plate as a separate object, and inclusion of the folding frame, west sill frame and barred feather. | [Inventory](collection/INVENTORY.md) and owner review |
+| 2026-12-19 | The matted bird and sill picture are separate. The two high north-wall photographs are the collector’s work. The red-matted picture and folding frame share an artist. Both fossils were found in gravel. | [Inventory](collection/INVENTORY.md) and owner review |

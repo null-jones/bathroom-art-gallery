@@ -8,8 +8,8 @@ artist:
   nationality: Canadian
   dates: null
 
-date: c. 1960s–80s
-medium: Cotton thread cross-stitch on linen; period teak frame with glass
+date: Undated
+medium: Cotton thread cross-stitch on linen in a glazed teak frame
 dimensions:
   # CHECK: the original record gives 5 x 7 in as height x width, but the
   # photograph is taller than it is wide. Re-measure before printing the label.
@@ -19,33 +19,29 @@ dimensions:
   unit: in
   note: null
 
-credit_line: Purchase
+credit_line: Purchase, 2018
 acquisition:
   method: purchase
-  source: A thrift store in Calgary
-  year: null
-provenance: Unknown. Purchased at a thrift store in Calgary.
+  source: Salvation Army thrift store on Macleod Trail, Calgary
+  year: 2018
+provenance: Purchased in 2018 at the Salvation Army thrift store on Macleod Trail in Calgary. Earlier ownership is unknown.
 
 location:
-  wall: west
-  along_ft: 3
+  wall: north
+  along_ft: null
   position_confirmed: false
 
 image: radishes.jpg
 image_alt: Cross-stitch of red radishes with green leaves beside the word RADISHES in brown lettering, in a rounded teak frame.
 
 label: >-
-  Cross-stitch saw a revival in the 1960s, when it became a popular pastime
-  at home. This piece, made between the 1960s and 1980s, was found in a
-  Calgary thrift store and is kept in its original condition, in its period
-  teak frame.
+  The maker stitched the word RADISHES in brown beside a bunch of red
+  radishes with green leaves. The collection acquired this piece in 2018
+  at the Salvation Army thrift store on Macleod Trail in Calgary.
 
-description: |-
-  Cross-stitch is a form of fibre art with ancient origins. In the 1960s it saw a revival, becoming a popular creative pastime at home, valued for its accessibility and its calming rhythm.
-
-  This piece was made between the 1960s and 1980s. Its close, even stitches and clear colours show the patience and skill the technique demands.
-
-  It was bought at a thrift store in Calgary and is kept in its original condition, in the period teak frame its maker chose.
+description: >-
+  Small crosses of cotton thread form both the lettering and the vegetables
+  on a linen ground. A rounded teak frame holds the needlework behind glass.
 
 artist_bio: null
 

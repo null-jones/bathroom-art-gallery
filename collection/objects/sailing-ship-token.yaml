@@ -1,0 +1,61 @@
+title: "[Sailing ship token]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "Undated"
+medium: Probably copper
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: sailing-ship-token.jpg
+image_alt: A three-masted sailing ship in profile on a round disc.
+image_note: Display case detail
+
+label: >-
+  Look high in the rigging. On early Ships Colonies & Commerce tokens the ship
+  flies an American flag. Later British makers substituted the Union Jack. This
+  three-masted ship may belong to the same family as its neighbour.
+description: >-
+  The two pieces sit side by side, one with lettering facing out and the other
+  with a ship sailing to the right. Together they suggest how the two faces of a
+  merchant halfpenny might look. The ship alone cannot establish the match. The
+  inscription on its other face would be decisive.
+artist_bio: null
+references:
+  - title: "Bank of Canada Review · The flags on the merchant tokens"
+    url: "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/bank/english/eaug75.htm?nodisclaimer=1"
+  - title: "Numista · A right-facing ship on a halfpenny"
+    url: "https://en.numista.com/82399"
+  - title: "Bank of Canada Museum · Ship flying the British flag"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1966.0160.02412.000/canada-unknown-12-penny-1835"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

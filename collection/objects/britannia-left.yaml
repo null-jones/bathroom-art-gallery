@@ -1,0 +1,59 @@
+title: "[Britain, probable halfpenny]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1897 (case label)"
+medium: Probably bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: britannia-left.jpg
+image_alt: A dark coin with a seated figure holding a long staff.
+image_note: Display case detail
+
+label: >-
+  Britannia sits with a shield and trident on both outer coins in this row. Size
+  gives a clue to their values. The smaller coin on the left is probably a
+  halfpenny, worth half its companion on the right.
+description: >-
+  The case gives 1897, when both the penny and the halfpenny showed Queen Victoria
+  in a veil on the portrait side. The halfpenny measures 25.5 mm across and the
+  penny 30.8 mm. The word to the left of Britannia should read HALF on the
+  smaller coin.
+artist_bio: null
+references:
+  - title: "Numista · Victoria halfpenny, veiled portrait"
+    url: "https://en.numista.com/4576"
+  - title: "Numista · Victoria penny, veiled portrait"
+    url: "https://en.numista.com/670"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

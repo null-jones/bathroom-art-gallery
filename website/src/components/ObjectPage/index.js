@@ -9,6 +9,7 @@ import ArtworkCard from '@site/src/components/ArtworkCard';
 import {
   artistLine,
   categoryLabel,
+  displayArtist,
   displayTitle,
   fmtDimensions,
   journalOrder,
@@ -54,9 +55,10 @@ export default function ObjectPage({object}) {
   const category = categoryLabel(categories, object.category);
   const dims = fmtDimensions(object.dimensions);
   const nat = artistLine(object.artist);
+  const artist = displayArtist(object);
   const wall = WALL_LABEL[object.location?.wall];
-  // Only label a work on view when the catalogue confirms it.
   const onView = object.status === 'on-view';
+  const surveyWall = object.status === 'draft' && wall && object.location.along_ft == null;
   const related = objects.filter((o) => o.slug !== object.slug).slice(0, 4);
   const description = paragraphs(object.description);
   const bio = paragraphs(object.artist_bio);
@@ -73,11 +75,13 @@ export default function ObjectPage({object}) {
               {category}　/　{String(index + 1).padStart(2, '0')}
             </p>
             <h1>{title}</h1>
-            <p>
-              {object.artist?.name || 'Artist to be confirmed'}
-              <br />
-              {[nat, object.date].filter(Boolean).join(' · ')}
-            </p>
+            {(artist || nat || object.date) && (
+              <p>
+                {artist}
+                {artist && (nat || object.date) && <br />}
+                {[nat, object.date].filter(Boolean).join(' · ')}
+              </p>
+            )}
             <div className="jw-facts">
               {[object.series, object.medium, dims, object.credit_line, object.accession_number]
                 .filter(Boolean)
@@ -86,12 +90,16 @@ export default function ObjectPage({object}) {
                 ))}
             </div>
             {object.label && <p>{object.label}</p>}
+            {object.room_key && (
+              <p><Link to={`/gallery?work=${object.slug}`}>Find in the 3D gallery →</Link></p>
+            )}
+            {object.category === 'numismatics' && <p><Link to="/coins">Explore the coin case →</Link></p>}
             {object.status === 'draft' && <p>Cataloguing in progress</p>}
             <AudioGuide object={object} />
             <a href="#details">Object details ↓</a>
           </aside>
           {object.image ? (
-            <Viewer image={image} title={title} alt={object.image_alt} />
+            <Viewer image={image} title={title} alt={object.image_alt} note={object.image_note} />
           ) : (
             <div className="jw-awaiting">Photograph to come</div>
           )}
@@ -121,6 +129,16 @@ export default function ObjectPage({object}) {
                   {bio.map((p) => (
                     <p key={p}>{p}</p>
                   ))}
+                </section>
+              )}
+              {object.references?.length > 0 && (
+                <section>
+                  <h2>Further reading</h2>
+                  <ul>
+                    {object.references.map(({title, url}) => (
+                      <li key={url}><a href={url}>{title}</a></li>
+                    ))}
+                  </ul>
                 </section>
               )}
               {object.audio?.transcript && (
@@ -156,6 +174,7 @@ export default function ObjectPage({object}) {
                 <Detail term="Location">
                   {onView && wall ? `${wall}${object.location.position_confirmed ? '' : ' (provisional)'}` : null}
                 </Detail>
+                <Detail term="Survey">{surveyWall ? `${wall} (provisional)` : null}</Detail>
                 <Detail term="Provenance">{object.provenance}</Detail>
               </dl>
               {object.map_number && <Link to="/#map">Gallery map · No. {object.map_number}</Link>}

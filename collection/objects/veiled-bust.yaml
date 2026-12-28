@@ -1,0 +1,46 @@
+title: "[Reproduction of The Veiled Virgin]"
+accession_number: null
+status: draft
+category: other
+
+artist:
+  name: Ellie Jones
+  nationality: null
+  dates: null
+
+date: null
+medium: 3D-printed PLA
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: null
+acquisition:
+  method: made
+  source: null
+  year: null
+provenance: null
+
+location:
+  wall: east
+  along_ft: null
+  position_confirmed: false
+
+image: veiled-bust.jpg
+image_alt: White bust on a round foot, with the face and hair visible beneath folds of a veil.
+image_note: Reference photograph
+
+label: >-
+  Ellie Jones 3D printed this reproduction of The Veiled Virgin in PLA.
+  The folds of the veil trace the contours of the face beneath it.
+description: null
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

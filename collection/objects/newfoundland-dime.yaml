@@ -1,0 +1,60 @@
+title: "[Newfoundland, 10 cents]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1943"
+medium: Sterling silver
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: newfoundland-dime.jpg
+image_alt: Pale coin marked 10 CENTS and 1943.
+image_note: Display case detail
+
+label: >-
+  Look beneath CENTS for 1943. Newfoundland still had its own currency when the
+  Ottawa mint struck this dime. Six years later, on 31 March 1949, Newfoundland
+  joined Canada.
+description: >-
+  The value and year are visible together. A crowned George VI appears on the
+  other face of this issue. A small C identifies the Canadian mint, a detail easy
+  to miss on a coin just over 18 mm across.
+artist_bio: null
+references:
+  - title: "Newfoundland Coin Varieties · The 1943 dime"
+    url: "https://www.nfldcurrency.ca/ten-cents/1943/"
+  - title: "Numista · George VI, Newfoundland 10 cents"
+    url: "https://en.numista.com/4584"
+  - title: "Newfoundland and Labrador Heritage · Terms of Union"
+    url: "https://www.heritage.nf.ca/articles/politics/terms-of-union-1949.php"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

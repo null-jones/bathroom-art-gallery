@@ -1,0 +1,59 @@
+title: "[Italy, 10 lire]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1955 (case label)"
+medium: Aluminium alloy
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: italy-10-lire.jpg
+image_alt: A pale coin showing a plough below REPVBBLICA ITALIANA.
+image_note: Display case detail
+
+label: >-
+  Giuseppe Romagnoli fitted a growing season onto two sides of a coin. A plough
+  crosses the face on view. On the other side two ears of wheat frame the number
+  10.
+description: >-
+  The Italian Republic introduced this lightweight design in 1951. The inscription
+  REPVBBLICA ITALIANA appears above the plough, with a V standing in for U. The R
+  is the mark of the Rome mint. The year beneath the plough appears consistent
+  with the case label’s 1955.
+artist_bio: null
+references:
+  - title: "Museo della Zecca di Roma · 10 lire, 1951"
+    url: "https://www.museozecca.ipzs.it/collezione/monete/dettaglio.html?monetaId=840"
+  - title: "Numista · Romagnoli’s plough and wheat design"
+    url: "https://en.numista.com/728"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

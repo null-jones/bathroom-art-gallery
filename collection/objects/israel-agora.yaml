@@ -1,0 +1,59 @@
+title: "[Israel, one agora]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1960–1980 (period of use)"
+medium: Aluminium alloy
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: israel-agora.jpg
+image_alt: A scalloped coin with grain stalks above Hebrew lettering.
+image_note: Display case detail
+
+label: >-
+  Three ears of barley rise inside a scalloped edge. Israel introduced the agora
+  in 1960 when it changed the way people counted small change. A pound that had
+  contained 1,000 prutot now held 100 agorot.
+description: >-
+  The country’s name appears in Hebrew and Arabic beneath the barley. The Bank of
+  Israel issued the one-agora coin in May 1960 and withdrew it in February 1980.
+  Its individual year is written in Hebrew beside the denomination on the hidden
+  face.
+artist_bio: null
+references:
+  - title: "Bank of Israel · Agora and Pound Series"
+    url: "https://www.boi.org.il/en/economic-roles/coins/agora-and-pound-series/"
+  - title: "Numista · The scalloped one-agora coin"
+    url: "https://en.numista.com/977"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

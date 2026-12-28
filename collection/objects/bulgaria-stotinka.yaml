@@ -1,0 +1,59 @@
+title: "[Bulgaria, one stotinka]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1962"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: bulgaria-stotinka.jpg
+image_alt: A small brass-coloured coin with a large 1 and 1962 between two sprigs.
+image_note: Display case detail
+
+label: >-
+  A large 1 and the year 1962 fit between two ears of grain on the smallest coin
+  in the case. This bronze stotinka came from the Sofia mint in the People’s
+  Republic of Bulgaria.
+description: >-
+  The inscription СТОТИНКА names the unit. A hundred stotinki made one lev. The
+  piece measures only 15 mm across in the Bulgarian National Bank catalogue.
+  Although the old label groups the bottom pair together, the two coins came from
+  different countries.
+artist_bio: null
+references:
+  - title: "Bulgarian National Bank · Coin catalogue, 1962 issue (PDF)"
+    url: "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_publication/pub_np_catalogues_coins_bg.pdf#page=45"
+  - title: "Numista · Bulgaria, one stotinka"
+    url: "https://en.numista.com/4916"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

@@ -13,11 +13,12 @@ placard generator and its standards.
 | `website/` | The public website (Docusaurus): home page, collection, object pages, gallery map, standards |
 | `placards/` | `make_placards.py`: print-ready gallery labels with QR codes, generated from the catalogue |
 | `brand/` | Wordmark, fonts and design tokens |
+| [`model/`](model/README.md) | Blender reconstruction, scan estimates and the interactive room |
 
 The standards for cataloguing, placards, hanging and lighting are published on
 the site under **Standards** (source: `website/docs/`).
 
-Track the room survey, artwork capture, digital twin and design decisions in the [gallery project plan](GALLERY_PLAN.md).
+Browse the [illustrated inventory](collection/INVENTORY.md) by wall. Track the room survey, artwork capture, digital twin and design decisions in the [gallery project plan](GALLERY_PLAN.md).
 
 ## Working on it
 

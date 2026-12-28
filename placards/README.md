@@ -12,6 +12,13 @@ pip install -r requirements.txt
 
 ## Printing
 
+Run `python placards/make_coin_case.py` for the one-page US Letter guide
+to the south-wall case at `output/pdf/coin-case.pdf`. Edit the row order
+and group text in `collection/signage/coin-case.yaml`. The guide uses the
+photographs and shared credit from the individual records.
+
+### Individual labels
+
 ```bash
 python placards/make_placards.py                    # every work on view, 6 x 4 in
 python placards/make_placards.py sailboats radishes # specific works

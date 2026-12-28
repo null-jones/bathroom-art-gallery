@@ -1,0 +1,51 @@
+title: "[Autumn stream]"
+accession_number: null
+status: draft
+category: paintings
+
+artist:
+  name: Imelda Wellner
+  nationality: Canadian
+  dates: null
+
+date: Undated
+medium: null
+dimensions:
+  # Same size as Sailboats, oriented vertically in IMG_0107.
+  height: 20
+  width: 16
+  depth: null
+  unit: in
+  note: null
+
+credit_line: Gift of Mike and Stephanie Jones
+acquisition:
+  method: gift
+  source: Mike and Stephanie Jones
+  year: "c. 2024"
+provenance: Mike and Stephanie Jones gave this painting to the collection around 2024.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: autumn-stream.jpg
+image_alt: A stream winds between tall trees with orange and yellow leaves towards pale hills.
+image_note: Reference photograph
+
+label: >-
+  A stream winds between tall trees toward a gap in the autumn foliage.
+  Imelda “Moe” Wellner, Ellie Jones’s great-grandmother, painted this
+  untitled landscape and the nearby painting [Sailboats].
+description: null
+artist_bio: >-
+  Imelda “Moe” Wellner was a prolific painter and the great-grandmother of
+  Ellie Jones. Her paintings depict scenes from her own life, many of them on
+  Prince Edward Island, and are kept by her family across Canada.
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

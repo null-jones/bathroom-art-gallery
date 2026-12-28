@@ -22,14 +22,14 @@ function loadDir(dir) {
     .map((f) => ({slug: f.replace(/\.yaml$/, ''), ...load(path.join(dir, f))}));
 }
 
-// Map numbers run clockwise from the north wall, then along each wall.
+// A wall alone is enough for the inventory. Only place pins for known offsets.
 function assignMapNumbers(objects) {
   const placed = objects
-    .filter((o) => o.location && WALL_ORDER.includes(o.location.wall))
+    .filter((o) => WALL_ORDER.includes(o.location?.wall) && Number.isFinite(o.location.along_ft))
     .sort(
       (a, b) =>
         WALL_ORDER.indexOf(a.location.wall) - WALL_ORDER.indexOf(b.location.wall) ||
-        (a.location.along_ft ?? 0) - (b.location.along_ft ?? 0),
+        a.location.along_ft - b.location.along_ft,
     );
   placed.forEach((o, i) => {
     o.map_number = i + 1;
@@ -49,6 +49,23 @@ export default function collectionPlugin(context) {
       const categories = load(path.join(ROOT, 'categories.yaml'));
       const keys = new Set(categories.map((c) => c.key));
       const objects = assignMapNumbers(loadDir(path.join(ROOT, 'objects')));
+      const coinCase = load(path.join(ROOT, 'signage/coin-case.yaml'));
+      const room = load(path.join(ROOT, 'layout.yaml'));
+      const coins = coinCase.rows.flatMap((row) => row.pieces.map(([slug]) => slug));
+      const records = new Map(objects.map((o) => [o.slug, o]));
+      for (const [wall, entries] of Object.entries(room)) {
+        for (const key of Object.keys(entries)) {
+          for (const slug of key === 'coin-case' ? coins : [key]) {
+            const obj = records.get(slug);
+            if (obj?.room_key || obj?.location?.wall !== wall ||
+                (key === 'coin-case' && obj.category !== 'numismatics')) {
+              throw new Error(`Check room assignment for ${slug} on ${wall}`);
+            }
+            // Coins have individual meshes but share the case's wall placement.
+            obj.room_key = key;
+          }
+        }
+      }
       for (const o of objects) {
         if (o.category && !keys.has(o.category)) {
           throw new Error(`collection/objects/${o.slug}.yaml: unknown category "${o.category}"`);
@@ -60,6 +77,8 @@ export default function collectionPlugin(context) {
       return {
         site: load(path.join(ROOT, 'site.yaml')),
         gallery: load(path.join(ROOT, 'gallery.yaml')),
+        coinCase,
+        room,
         categories,
         objects,
         exhibitions: loadDir(path.join(ROOT, 'exhibitions')),

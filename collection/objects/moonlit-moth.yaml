@@ -1,0 +1,47 @@
+title: "[Moonlit moth]"
+accession_number: null
+status: draft
+category: prints
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "2023"
+medium: Print
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: null
+acquisition:
+  method: null
+  source: null
+  year: null
+provenance: null
+
+location:
+  wall: west
+  along_ft: null
+  position_confirmed: false
+
+image: moonlit-moth.jpg
+image_alt: Black and white image of a long-legged moth in front of a bright moon above a fence.
+image_note: Reference photograph
+
+label: >-
+  A long-legged moth balances on a single fence post. The full moon
+  silhouettes its curling antennae, and its pale eyes stand out
+  against the dark of its face.
+description: null
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

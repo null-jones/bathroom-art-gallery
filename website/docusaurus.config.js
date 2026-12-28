@@ -76,6 +76,8 @@ const config = {
         items: [
           {to: '/', label: 'Home', position: 'right', exact: true},
           {to: '/collection', label: 'Collection', position: 'right'},
+          {to: '/coins', label: 'Coin case', position: 'right'},
+          {to: '/gallery', label: '3D gallery', position: 'right'},
         ],
       },
       footer: {
@@ -85,6 +87,7 @@ const config = {
             items: [
               {label: 'Collection', to: '/collection'},
               {label: 'Gallery map', to: '/#map'},
+              {label: '3D gallery', to: '/gallery'},
               {label: 'Exhibitions', to: '/#exhibitions'},
             ],
           },

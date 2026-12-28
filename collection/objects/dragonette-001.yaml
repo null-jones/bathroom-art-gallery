@@ -1,0 +1,48 @@
+title: Dragonette-001 First Image
+accession_number: null
+status: draft
+category: photography
+
+artist:
+  name: Ellie Jones
+  nationality: null
+  dates: null
+
+date: null
+medium: Satellite image printed on aluminum
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: Gift of Wyvern
+acquisition:
+  method: gift
+  source: Wyvern
+  year: null
+provenance: Ellie Jones received this print as one of the copies distributed to the Wyvern team.
+
+location:
+  wall: north
+  along_ft: null
+  position_confirmed: false
+
+image: dragonette-001.jpg
+image_alt: Monochrome satellite image of ridged terrain in Libya with a dark border and a wavelength scale.
+image_note: Reference photograph
+
+label: >-
+  Ellie Jones helped build Wyvern’s image processing infrastructure and
+  commission its first satellite. Jones created this work from the satellite’s
+  first image, captured over Libya. Wyvern gave aluminum prints to members of
+  the team.
+description: The upper border reads “WYVERN – BETTER EARTH FROM SPACE”, “DRAGONETTE-001” and “FIRST IMAGE”.
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

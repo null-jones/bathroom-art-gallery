@@ -1,0 +1,61 @@
+title: "[Possible P.E.I. cent]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "Possibly 1871"
+medium: Possibly bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: fourth-disc.jpg
+image_alt: A pale round coin with a faint design largely obscured by glare.
+image_note: Display case detail
+
+label: >-
+  The original label lists a Prince Edward Island cent. If this is that coin, look
+  for three saplings beneath an oak. The three stand for Kings, Queens and Prince
+  counties. The oak represents Britain.
+description: >-
+  Reflections obscure most of this piece. Its size is consistent with the island’s
+  1871 cent, but the identification rests chiefly on the case label. On a
+  confirmed example, the motto PARVA SUB INGENTI surrounds the trees. The other
+  face shows Queen Victoria and the date. The published diameter is 25.4 mm.
+artist_bio: null
+references:
+  - title: "Bank of Canada Museum · Victoria, Prince Edward Island cent, 1871"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1974.0151.00015.000/canada-victoria-1-cent-1871"
+  - title: "Fred Bowman · Provincial decimal coins, Prince Edward Island (PDF)"
+    url: "https://www.bankofcanadamuseum.ca/static/fred_bowman_1962_encyclopedia_of_canadian_coins_tokens_and_medals_vol_28_provincial_decimal_patterns.pdf#page=22"
+  - title: "Numista · The oak and saplings cent"
+    url: "https://en.numista.com/989"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

@@ -1,0 +1,60 @@
+title: "[Canada, cent with two leaves]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1933 (case label)"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: canadian-cent-3.jpg
+image_alt: A small coin with CANADA above ONE CENT between leaves.
+image_note: Display case detail
+
+label: >-
+  Two maple leaves stand apart, one on either side of ONE CENT. Fred Lewis
+  designed them for the smaller cent. In 1937 a new design joined the leaves on a
+  single twig.
+description: >-
+  The separate leaves place this coin in the 1920–1936 series. CANADA sits above
+  the value, with the year below. The original label reads 1933. The last digit
+  needs a closer look. George V appears on the portrait side of this series.
+artist_bio: null
+references:
+  - title: "Royal Canadian Mint · Fred Lewis and the two maple leaves"
+    url: "https://www.mint.ca/en/discover/canadian-circulation/1-cent"
+  - title: "Bank of Canada Museum · George V cent, 1933"
+    url: "https://www.bankofcanadamuseum.ca/collection/artefact/view/1962.0006.00140.000/canada-george-v-1-cent-1933"
+  - title: "Numista · George V small cent"
+    url: "https://en.numista.com/436"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

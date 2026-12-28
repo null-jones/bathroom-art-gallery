@@ -2,12 +2,13 @@ import React, {useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import {categoryLabel, displayTitle, journalOrder, useCollection} from '@site/src/lib/collection';
+import {categoryLabel, displayArtist, displayTitle, journalOrder, useCollection} from '@site/src/lib/collection';
 
 function Entry({work, number, categories}) {
   const image = useBaseUrl(work.image ? `/img/collection/${work.image}` : '/');
   const target = `/collection/${work.slug}`;
   const title = displayTitle(work);
+  const caption = [displayArtist(work), work.image_note].filter(Boolean).join(' · ');
   return (
     <article className="jw-entry">
       {work.image && (
@@ -16,7 +17,7 @@ function Entry({work, number, categories}) {
             <img src={image} alt={work.image_alt || title} loading="lazy" />
           </Link>
           <figcaption>
-            <i>{title}</i>　/　{work.artist?.name || 'Artist unknown'}
+            <i>{title}</i>{caption && `　/　${caption}`}
           </figcaption>
         </figure>
       )}
@@ -59,6 +60,7 @@ export default function Collection() {
           </div>
         </div>
         <div aria-live="polite">
+          {selected === 'numismatics' && <p><Link to="/coins">Browse the coins in case order →</Link></p>}
           {shown.length === 0 && <p>No works in this category yet.</p>}
           {shown.map((work) => (
             <Entry key={work.slug} work={work} number={works.indexOf(work) + 1} categories={categories} />

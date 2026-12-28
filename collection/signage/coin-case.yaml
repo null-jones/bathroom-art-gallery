@@ -1,0 +1,60 @@
+title: Small change
+intro: Follow the six rows from the top of the case, reading each from left to right.
+# Each entry pairs an object slug with its thumbnail width in points.
+rows:
+  - title: A Newfoundland dime
+    pieces:
+      - [newfoundland-dime, 26]
+    text: >-
+      Look for 1943 beneath CENTS. Ottawa struck this silver dime for
+      Newfoundland while it still had its own currency. Six years later, on
+      31 March 1949, Newfoundland joined Canada.
+  - title: Trade and politics on Prince Edward Island
+    pieces:
+      - [ships-commerce, 34]
+      - [sailing-ship-token, 34]
+      - [self-government, 34]
+      - [fourth-disc, 34]
+    text: >-
+      Merchants supplied tokens when small change ran short. The ship may
+      show the other side of the first token’s design. The third calls for
+      “Self Government and Free Trade”. The last may be the island’s 1871 cent.
+  - title: Four Canadian cents
+    pieces:
+      - [canadian-cent-1, 34]
+      - [canadian-cent-2, 34]
+      - [canadian-cent-3, 26]
+      - [canadian-cent-4, 26]
+    text: >-
+      Watch the maple leaves change as the cent shrinks. A vine circles
+      ONE CENT on the second coin. On the third, just two leaves flank
+      the words. Canada made both large and small cents in 1920.
+  - title: Britannia and the cartwheel
+    pieces:
+      - [britannia-left, 34]
+      - [britannia-centre, 48]
+      - [britannia-right, 41]
+    text: >-
+      Between a probable halfpenny and a penny sits a broad-rimmed
+      “cartwheel”. In 1797 Birmingham’s Soho Mint struck two sizes.
+      The penny weighed an ounce of copper and the twopence twice that.
+      The size here suggests a penny.
+  - title: Barley, elephant, plough and torches
+    pieces:
+      - [israel-agora, 27]
+      - [laos-20-cents, 36]
+      - [italy-10-lire, 31]
+      - [yugoslavia-dinar, 27]
+    text: >-
+      Three ears of barley mark Israel’s agora. A three-headed elephant
+      surrounds the hole in the Lao coin, probably 20 cents. Italy’s
+      10 lire pairs a plough with wheat. At right, look for the torches
+      on a likely Yugoslav dinar.
+  - title: One alphabet, two countries
+    pieces:
+      - [bulgaria-stotinka, 21]
+      - [ussr-10-kopecks, 24]
+    text: >-
+      Both coins use Cyrillic lettering. Bulgaria’s 1962 stotinka shows
+      its value between ears of grain. A hammer and sickle cross the globe
+      on the Soviet coin, listed on the case label as 10 kopecks from 1979.

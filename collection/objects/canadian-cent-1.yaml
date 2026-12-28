@@ -1,0 +1,59 @@
+title: "[Canada, large cent with Victoria]"
+accession_number: null
+status: draft
+category: numismatics
+
+artist:
+  name: null
+  nationality: null
+  dates: null
+
+date: "1893 (case label)"
+medium: Bronze
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: From the collections of Imelda Wellner and Giuseppi Gini
+acquisition:
+  method: null
+  source: Imelda Wellner or Giuseppi Gini
+  year: "c. 2009 (Wellner) or c. 2019 (Gini)"
+provenance: >-
+  The case brings together pieces acquired from Imelda Wellner’s collection
+  around 2009 and Giuseppi Gini’s around 2019. The original display label
+  credits both collectors without assigning this piece to either one.
+
+location:
+  wall: south
+  along_ft: null
+  position_confirmed: false
+
+image: canadian-cent-1.jpg
+image_alt: A large brown coin with a left-facing portrait and lettering along the rim.
+image_note: Display case detail
+
+label: >-
+  Queen Victoria faces left on the first of four Canadian cents. On the other
+  side, a vine of maple leaves curls around the date and value. You can see a
+  version of that design on the next cent in the row.
+description: >-
+  The portrait and size fit Victoria’s large bronze cent. The year is on
+  the side facing away from the viewer, within a circle of maple leaves. The case
+  gives 1893, a date consistent with the portrait. Cents of this type measure
+  25.4 mm across.
+artist_bio: null
+references:
+  - title: "Royal Canadian Mint · The changing Canadian cent"
+    url: "https://www.mint.ca/en/discover/canadian-circulation/1-cent"
+  - title: "Numista · Victoria large cent, 1876–1901"
+    url: "https://en.numista.com/440"
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null

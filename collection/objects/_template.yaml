@@ -35,10 +35,12 @@ location:
 
 image: null                 # File in website/static/img/collection/
 image_alt: null             # What the photograph shows, for screen readers
+image_note: null            # Public note for a temporary image or scan view
 
 label: null                 # Placard text: 50 words or fewer
 description: null           # Longer text for the website
 artist_bio: null
+references: []              # Optional public sources, each with a title and url
 
 audio:
   stop: null                # Audio guide stop number

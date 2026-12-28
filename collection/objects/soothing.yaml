@@ -9,8 +9,8 @@ artist:
   nationality: null
   dates: null
 
-date: null
-medium: Acrylic pour
+date: "c. 2019"
+medium: Acrylic pour on canvas with a resin finish
 dimensions:
   height: null
   width: null
@@ -18,22 +18,26 @@ dimensions:
   unit: in
   note: null
 
-credit_line: null
+credit_line: Gift of Susan Gini-Jones
 acquisition:
-  method: null
-  source: null
+  method: gift
+  source: Susan Gini-Jones
   year: null
-provenance: null
+provenance: Susan Gini-Jones gave the painting to the collection.
 
 location:
-  wall: south
-  along_ft: 2.2
+  wall: west
+  along_ft: null
   position_confirmed: false
 
-image: null
-image_alt: null
+image: soothing.jpg
+image_alt: A band of white foam crosses a long turquoise and deep blue canvas, with glare near the centre.
+image_note: Reference photograph
 
-label: null
+label: >-
+  A single wave stretches across the canvas. At the left, the foam
+  spreads into long white streaks. At the right, it narrows to a
+  fine line between deep blue and turquoise.
 description: null
 artist_bio: null
 

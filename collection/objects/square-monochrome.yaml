@@ -1,0 +1,44 @@
+title: "[Croft Street study, Toronto]"
+accession_number: null
+status: draft
+category: photography
+
+artist:
+  name: Ellie Jones
+  nationality: null
+  dates: null
+
+date: "2018"
+medium: Digital print from a scan of black-and-white film
+dimensions:
+  height: null
+  width: null
+  depth: null
+  unit: in
+  note: null
+
+credit_line: null
+acquisition:
+  method: made
+  source: null
+  year: null
+provenance: null
+
+location:
+  wall: north
+  along_ft: null
+  position_confirmed: false
+
+image: square-monochrome.jpg
+image_alt: Room scan detail of a square dark image with a pale central mark and a dense repeating pattern.
+image_note: Room scan detail
+
+label: Ellie Jones took this untitled photograph in Toronto in 2018 as part of a larger study of Croft Street.
+description: null
+artist_bio: null
+
+audio:
+  stop: null
+  file: null
+  narrator: null
+  transcript: null
